@@ -1,5 +1,5 @@
 # Garbage Classification with Transfer Learning
-
+https://github.com/SDAIAAcademy
 ## Project
 A model that looks at a photo of a piece of waste and says which material it is (cardboard, glass, metal, paper, plastic, trash). It could help recycling apps or smart bins sort waste.
 
